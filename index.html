@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Muthulakshmi V | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #263348;
+  line-height: 1.7;
+}
+
+header {
+  background: #14243a;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h2 {
+  color: #80d8ff;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #80d8ff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #14243a, #294d70);
+  color: white;
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 12px;
+}
+
+.hero h3 {
+  color: #80d8ff;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #e1eaf3;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 28px;
+  background: #80d8ff;
+  color: #14243a;
+  padding: 12px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 10%;
+}
+
+section h2 {
+  color: #14243a;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(20,36,58,0.07);
+}
+
+.card h3 {
+  color: #24577c;
+  margin-bottom: 8px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: #e2f2fb;
+  color: #17496b;
+  padding: 9px 17px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+footer {
+  background: #14243a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.contact a {
+  color: #176b9c;
+  text-decoration: none;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 18px 6%;
+  }
+
+  .hero {
+    padding: 75px 7%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  section {
+    padding: 45px 7%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Muthulakshmi V.</h2>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#internships">Internships</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Hello, I'm Muthulakshmi!</h1>
+  <h3>Aspiring IT Professional</h3>
+
+  <p>
+    I am a final-year Electronics and Communication
+    Engineering student interested in programming,
+    web development and learning new technologies.
+  </p>
+
+  <a href="#projects">Explore My Projects</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+
+  <div class="card">
+    I am pursuing my B.E. in Electronics and
+    Communication Engineering at Government College
+    of Engineering, Tirunelveli.
+
+    I have programming knowledge in C, C++ and Python,
+    along with exposure to web development and
+    Microsoft Excel.
+
+    I enjoy working in teams, communicating ideas
+    and solving problems. I am looking forward to
+    beginning my professional career in the IT industry.
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="card skills">
+    <span>C Programming</span>
+    <span>C++</span>
+    <span>Python</span>
+    <span>HTML</span>
+    <span>Microsoft Excel</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="card">
+    <h3>B.E. Electronics and Communication Engineering</h3>
+    <p>Government College of Engineering, Tirunelveli</p>
+    <p>Anna University</p>
+    <p>Expected Graduation: 2027</p>
+    <p>CGPA: 8.00</p>
+  </div>
+</section>
+
+<section id="internships">
+  <h2>Internship Experience</h2>
+
+  <div class="card">
+    <h3>Entudio Private Limited</h3>
+    <p>
+      Gained exposure to HTML and web development
+      fundamentals during the internship.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Zidio – Web Development Internship</h3>
+    <p>
+      Contributed to the front-end development of
+      IntelMate, a web-based live meeting platform
+      designed for workplace meetings.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Academic & Internship Projects</h2>
+
+  <div class="card">
+    <h3>Automatic Gas Leakage Detector</h3>
+    <p>
+      An Arduino-based academic project focused on
+      detecting gas leakage using electronic sensors.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>IoT-Based Smart Lock System</h3>
+    <p>
+      An academic project exploring IoT concepts
+      and smart electronic locking systems.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>IntelMate – Live Meeting Platform</h3>
+    <p>
+      A web-based workplace meeting platform.
+      Contributed to its front-end development
+      during the Zidio internship.
+    </p>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+
+  <div class="card">
+    <p>C Programming</p>
+    <p>C++ Programming</p>
+    <p>Python Programming</p>
+    <p>Microsoft Excel</p>
+    <p>Soft Skills</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <div class="card">
+    <p>Location: Tirunelveli, Tamil Nadu</p>
+
+    <p>
+      Email:
+      <a href="mailto:muthubanu676@gmail.com">
+        muthubanu676@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Muthulakshmi V. | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
